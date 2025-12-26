@@ -2,6 +2,8 @@
 
 A simple AI chat application built with Next.js 16 and the Vercel AI SDK.
 
+This project was built as part of the blog post [Building an AI Chat App with Next.js](https://www.tenxdeveloper.com/blog/building-ai-chat-app-nextjs).
+
 ## Tech Stack
 
 - **Framework**: [Next.js 16](https://nextjs.org/)
